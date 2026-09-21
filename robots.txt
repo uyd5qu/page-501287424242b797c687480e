@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blapvdr.cn/sitemap.xml
